@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+
+# Next.js
+.next/
+out/
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Strapi
+backend/.tmp/
+backend/.cache/
+backend/build/
+backend/dist/
+backend/public/uploads/
+backend/.strapi/
+
+# Local databases
+database/db.db
+backend/.tmp/data.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Next.js generated files
+next-env.d.ts
+
+# macOS
+.DS_Store

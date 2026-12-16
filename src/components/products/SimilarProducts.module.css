@@ -1,0 +1,148 @@
+.section {
+  padding: 80px var(--page-padding);
+  background-color: var(--light-surface);
+  color: var(--text-primary);
+}
+
+/* Header */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.title {
+  font-size: clamp(32px, 4vw, 56px);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+/* Navigation */
+
+.navigation {
+  display: flex;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 48px;
+  height: 48px;
+
+  background: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--text-primary);
+  border-radius: 0;
+
+  cursor: pointer;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.arrow:hover {
+  background-color: var(--dark-text);
+  color: var(--light-surface);
+}
+
+.arrow:focus-visible {
+  outline: 2px solid var(--dark-text);
+  outline-offset: 3px;
+}
+
+/* Carousel */
+
+.list {
+  display: flex;
+  align-items: stretch;
+  gap: 24px;
+
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+
+  list-style: none;
+  margin: 0;
+  padding: 4px 0;
+}
+
+.list::-webkit-scrollbar {
+  display: none;
+}
+
+/* Product cards */
+
+.item {
+  display: flex;
+  flex: 0 0 calc((100% - 72px) / 4);
+  min-width: 0;
+  scroll-snap-align: start;
+}
+
+.item > article {
+  width: 100%;
+  flex: 1;
+}
+
+/* Tablet */
+
+@media (max-width: 1023px) {
+  .section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  .item {
+    flex-basis: calc((100% - 24px) / 2);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 639px) {
+  .section {
+    padding: 40px 20px;
+  }
+
+  .header {
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .navigation {
+    gap: 8px;
+  }
+
+  .arrow {
+    width: 36px;
+    height: 36px;
+  }
+
+  .list {
+    gap: 16px;
+  }
+
+  .item {
+    flex-basis: 100%;
+  }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .arrow {
+    transition: none;
+  }
+}

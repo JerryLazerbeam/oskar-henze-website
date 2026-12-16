@@ -1,0 +1,28 @@
+.heart {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  color: #fff;
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+
+  cursor: pointer;
+  z-index: 1;
+  transition: all 0.25s ease;
+}
+
+.heart:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.08);
+}

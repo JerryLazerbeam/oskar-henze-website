@@ -1,0 +1,104 @@
+.card {
+  position: relative;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+}
+
+.card > a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  color: inherit;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 16px;
+  margin-bottom: 20px;
+}
+
+.title {
+  font-style: italic;
+}
+
+.card > button {
+  margin-top: auto;
+}
+
+/* Passepartout */
+
+.imageWrap {
+  position: relative;
+  box-sizing: content-box;
+  background-color: var(--passepartout, #cbcdcf);
+  border: 20px solid var(--passepartout, #cbcdcf);
+  overflow: hidden;
+}
+
+.imageWrap > a {
+  display: block;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.image {
+  object-fit: contain;
+  transition: transform 0.5s ease;
+}
+
+/* Hover */
+
+.imageWrap > a:hover .image {
+  transform: scale(1.035);
+}
+
+/* Product information */
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  color: #cbcdcf;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.artist {
+  color: var(--artist-text);
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
+}
+
+/* Tablet */
+
+@media (max-width: 1023px) {
+  .imageWrap {
+    border-width: 16px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 639px) {
+  .imageWrap {
+    border-width: 12px;
+  }
+
+  .card > a {
+    margin-top: 12px;
+  }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .image {
+    transition: none;
+  }
+
+  .imageWrap > a:hover .image {
+    transform: none;
+  }
+}

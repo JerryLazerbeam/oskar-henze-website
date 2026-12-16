@@ -1,0 +1,313 @@
+/* ========================================
+   CONTAINER
+======================================== */
+
+.container {
+  width: 100%;
+  margin: 0;
+  padding: 24px 0 80px;
+  background: var(--light-surface);
+}
+
+.breadcrumb,
+.detail {
+  width: 100%;
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--page-padding);
+  padding-right: var(--page-padding);
+}
+
+/* ========================================
+   BREADCRUMB
+======================================== */
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+  font-size: 12px;
+  font-style: italic;
+  letter-spacing: 0.8px;
+  color: var(--accent);
+}
+
+.breadcrumb a {
+  color: var(--accent);
+  transition: color var(--transition);
+}
+
+.breadcrumb a:hover {
+  color: var(--text-primary);
+}
+
+.breadcrumb span {
+  color: var(--text-primary);
+}
+
+/* ========================================
+   LAYOUT
+======================================== */
+
+.detail {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(40px, 6vw, 90px);
+}
+
+/* ========================================
+   GALLERY
+======================================== */
+
+.gallery {
+  --frame-padding: clamp(16px, 2.5vw, 36px);
+  --image-max-height: max(180px, calc(100dvh - 280px));
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 0;
+  padding: var(--frame-padding);
+}
+
+.imageWrap {
+  position: relative;
+  max-width: 100%;
+  outline: var(--frame-padding) solid var(--passepartout);
+  overflow: hidden;
+}
+
+.landscape {
+  width: 100%;
+}
+
+.portrait {
+  max-width: 100%;
+}
+
+.image {
+  object-fit: contain;
+}
+
+/* ========================================
+   PRODUCT INFORMATION
+======================================== */
+
+.info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 16px;
+  min-width: 0;
+}
+
+.eyebrow {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.info h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(36px, 3.8vw, 60px);
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.15;
+  letter-spacing: -1px;
+  overflow-wrap: anywhere;
+  margin-bottom: 12px;
+  color: var(--text-primary);
+}
+
+.artist {
+  font-size: 16px;
+  color: var(--artist-text);
+  margin-bottom: 28px;
+}
+
+.description {
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--text-secondary);
+  max-width: 460px;
+  margin-bottom: 32px;
+}
+
+/* ========================================
+   PURCHASE
+======================================== */
+
+.purchase {
+  width: 100%;
+  border-top: 1px solid var(--border);
+  padding-top: 24px;
+  margin-bottom: 32px;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-bottom: 24px;
+}
+
+.actions {
+  width: 100%;
+}
+
+/* ========================================
+   ADDITIONAL INFORMATION
+======================================== */
+
+.additionalInfo {
+  width: 100%;
+}
+
+.additionalInfo details {
+  border-top: 1px solid var(--border);
+  padding: 18px 0;
+}
+
+.additionalInfo details:last-child {
+  border-bottom: 1px solid var(--border);
+}
+
+.additionalInfo summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  list-style: none;
+  font-size: 14px;
+  color: var(--text-primary);
+  letter-spacing: 0.5px;
+  transition: color var(--transition);
+}
+
+.additionalInfo summary:hover {
+  color: var(--accent);
+}
+
+.additionalInfo summary::-webkit-details-marker {
+  display: none;
+}
+
+.additionalInfo summary::after {
+  content: "+";
+  font-size: 20px;
+  font-weight: 400;
+  margin-left: 16px;
+}
+
+.additionalInfo details[open] summary::after {
+  content: "−";
+}
+
+.additionalInfo details p,
+.additionalInfo details a {
+  display: block;
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--text-secondary);
+  margin-top: 12px;
+}
+
+.additionalInfo details a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 1024px) {
+  .detail {
+    gap: 40px;
+  }
+
+  .info {
+    padding-top: 0;
+  }
+
+  .gallery {
+    --frame-padding: 24px;
+  }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 768px) {
+  .container {
+    padding: 24px 0 60px;
+  }
+
+  .breadcrumb,
+  .detail {
+    padding-left: var(--page-padding);
+    padding-right: var(--page-padding);
+  }
+
+  .breadcrumb {
+    margin-bottom: 24px;
+    gap: 8px;
+    font-size: 11px;
+  }
+
+  .detail {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .gallery {
+    --frame-padding: 20px;
+    --image-max-height: 55dvh;
+  }
+
+  .info h1 {
+    font-size: clamp(32px, 7vw, 42px);
+  }
+
+  .artist {
+    margin-bottom: 24px;
+  }
+
+  .description {
+    max-width: none;
+    margin-bottom: 24px;
+  }
+
+  .price {
+    font-size: 26px;
+  }
+}
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 480px) {
+  .gallery {
+    --frame-padding: 16px;
+  }
+
+  .detail {
+    gap: 24px;
+  }
+
+  .eyebrow {
+    margin-bottom: 12px;
+  }
+
+  .additionalInfo details {
+    padding: 16px 0;
+  }
+}

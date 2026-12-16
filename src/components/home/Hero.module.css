@@ -1,0 +1,212 @@
+/* ========================================
+   DESKTOP
+======================================== */
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  grid-template-rows: 1fr auto auto 1fr;
+  column-gap: clamp(30px, 5vw, 80px);
+  row-gap: 20px;
+  padding: 60px var(--page-padding);
+  background: var(--light-surface);
+  color: var(--dark-text);
+}
+
+/* ========================================
+   ARTWORK
+======================================== */
+
+.hero img {
+  grid-column: 1;
+  grid-row: 1 / 5;
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  max-height: 480px;
+  object-fit: contain;
+  object-position: center;
+  align-self: center;
+  justify-self: center;
+}
+
+/* ========================================
+   HEADING
+======================================== */
+
+.hero h1 {
+  color: var(--text-primary);
+  grid-column: 2;
+  grid-row: 1;
+  align-self: end;
+  font-size: clamp(48px, 5vw, 85px);
+  font-weight: 400;
+  font-style: italic;
+  line-height: 0.95;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+
+.hero h1::before {
+  content: "INDEPENDENT ARTIST / SWEDEN";
+  display: block;
+  margin-bottom: 25px;
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 2px;
+}
+
+/* ========================================
+   PRESENTATION
+======================================== */
+
+.hero p {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: start;
+  max-width: 420px;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* ========================================
+   CTA
+======================================== */
+
+.hero > a {
+  grid-column: 2;
+  grid-row: 3;
+  align-self: start;
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+
+  margin-top: 10px;
+  padding: 18px 32px;
+
+  width: 100%;
+  background: var(--surface);
+  color: #cbcdcf;
+  border: 1px solid var(--border);
+  border-radius: 0;
+
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+
+  cursor: pointer;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.hero > a:hover {
+  background: transparent;
+  color: var(--accent);
+}
+
+.hero > a::after {
+  content: "↗";
+  font-size: 20px;
+  transition: transform var(--transition);
+}
+
+.hero > a:hover::after {
+  transform: translate(3px, -3px);
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 1023px) {
+  .hero {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+    grid-template-rows: auto auto auto;
+    gap: 0;
+    padding: 0;
+  }
+
+  .hero img {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    width: 100%;
+    max-width: none;
+    height: clamp(320px, 42vw, 650px);
+    max-height: none;
+    object-fit: cover;
+  }
+
+  .hero h1 {
+    grid-column: 1;
+    grid-row: 2 / 4;
+    align-self: center;
+    padding: 65px var(--page-padding);
+    font-size: clamp(48px, 8vw, 90px);
+  }
+
+  .hero h1::before {
+    margin-bottom: 30px;
+  }
+
+  .hero p {
+    grid-column: 2;
+    grid-row: 2;
+    align-self: end;
+    padding: 55px var(--page-padding) 0 0;
+    font-size: 14px;
+  }
+
+  .hero > a {
+    grid-column: 2;
+    grid-row: 3;
+    margin: 25px var(--page-padding) 55px 0;
+  }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 639px) {
+  .hero {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hero img {
+    order: -1;
+    height: 330px;
+  }
+
+  .hero h1 {
+    align-self: stretch;
+    padding: 35px 20px 25px;
+    font-size: clamp(50px, 12vw, 76px);
+  }
+
+  .hero h1::before {
+    margin-bottom: 20px;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+  }
+
+  .hero p {
+    align-self: stretch;
+    padding: 0 20px;
+    font-size: 14px;
+  }
+
+  .hero > a {
+    margin: 25px 20px 40px;
+    align-self: flex-start;
+  }
+}

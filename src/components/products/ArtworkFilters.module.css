@@ -1,0 +1,94 @@
+.filtersSection {
+  width: 100%;
+  margin: 40px 0 60px;
+}
+
+.categoryNav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  border-bottom: 1px solid #cbcdcf;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 51px;
+}
+
+.categoryButton {
+  background: none;
+  border: none;
+  font-style: italic;
+  padding: 0;
+  color: #cbcdcf;
+  font-family: "Antic Didone", serif;
+  font-size: 15px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.categoryButton:hover {
+  color: #f7f7f7;
+}
+
+.active {
+  color: #f7f7f7;
+  font-weight: 600;
+}
+
+.subcategoryNav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 51px;
+}
+
+.subcategoryButton {
+  background: none;
+  border: none;
+  font-style: italic;
+  padding: 0;
+  color: #cbcdcf;
+  font-family: "Antic Didone", serif;
+  font-size: 13px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.subcategoryButton:hover {
+  color: #f7f7f7;
+}
+
+.subcategoryActive {
+  color: #f7f7f7;
+
+  text-underline-offset: 5px;
+}
+
+.categoryButton:not(:last-child)::after {
+  content: "/";
+  margin-left: 32px;
+  color: #cbcdcf;
+  font-weight: 400;
+}
+
+.subcategoryButton:not(:last-child)::after {
+  content: "/";
+  margin-left: 28px;
+  color: #cbcdcf;
+  font-weight: 400;
+}
+
+.heading {
+  margin-bottom: 20px;
+  margin-top: 20px;
+  padding-left: 51px;
+}
+.heading h1 {
+  font-size: 32px;
+  font-weight: 600;
+  font-style: italic;
+  font-family: "Antic Didone", serif;
+  margin: 0;
+  color: #cbcdcf;
+}

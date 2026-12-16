@@ -1,0 +1,446 @@
+.about {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: var(--light-surface);
+  color: var(--text-primary);
+}
+
+/* GENERAL */
+
+.about h1,
+.about h2 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  line-height: 1.08;
+  font-style: italic;
+  color: var(--text-primary);
+}
+
+.about h1 em,
+.about h2 em {
+  font-weight: 400;
+  font-style: italic;
+}
+
+.about p {
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.85;
+  color: var(--text-secondary);
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: 16px;
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.image {
+  position: relative;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+/* SHARED CONTENT WIDTH */
+
+.intro,
+.artist,
+.process,
+.studio {
+  max-width: 1180px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 55px;
+  padding-right: 55px;
+}
+
+/* INTRODUCTION */
+
+.intro {
+  padding-top: 45px;
+  padding-bottom: 0;
+}
+
+.intro h1 {
+  max-width: 600px;
+  margin: 0 0 22px;
+  font-size: clamp(30px, 2.5vw, 40px);
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+.introContent {
+  display: flow-root;
+}
+
+.introText {
+  max-width: 100%;
+  padding-top: 0;
+}
+
+.introText p {
+  margin: 0 0 12px;
+}
+
+.introImage {
+  float: right;
+  width: 35%;
+  height: auto;
+  margin: 0 0 35px 35px;
+  overflow: visible;
+}
+
+.introImage img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.imageCaption {
+  display: block;
+  position: static;
+  font-family: var(--font-body);
+  font-size: 15px;
+  background: var(--light-surface);
+  color: var(--text-secondary);
+  text-align: left;
+  text-shadow: none;
+}
+
+/* THE ARTIST */
+
+.artist {
+  display: grid;
+  grid-template-columns: 370px minmax(0, 1fr);
+  align-items: start;
+  justify-content: start;
+  gap: 40px;
+  padding-top: 35px;
+  padding-bottom: 0;
+}
+
+.artistImage {
+  width: 100%;
+  max-width: 370px;
+  height: auto;
+  overflow: visible;
+}
+
+.artistImage img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.artistText {
+  max-width: 100%;
+  padding-top: 5px;
+}
+
+.artistText h1 {
+  margin: 0 0 22px;
+  font-size: clamp(30px, 2.5vw, 40px);
+  line-height: 1.12;
+}
+
+.artistText p {
+  margin: 0 0 12px;
+}
+
+/* CREATIVE PROCESS */
+
+.process {
+  display: grid;
+  grid-template-columns: 1fr 0.55fr;
+  align-items: start;
+  gap: 40px;
+  padding-top: 35px;
+  padding-bottom: 0;
+}
+
+.processHeader {
+  display: block;
+  margin: 0;
+}
+
+.processHeader h1 {
+  margin: 0 0 22px;
+  font-size: clamp(30px, 2.5vw, 40px);
+  line-height: 1.12;
+}
+
+.processHeader > p {
+  max-width: 100%;
+  margin: 0 0 12px;
+}
+
+.processImages {
+  display: block;
+  width: 100%;
+  margin: 0;
+}
+
+.processImageSmall {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.processImageSmall img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.processFooter {
+  max-width: 600px;
+  margin: 20px 0 0 auto;
+  text-align: left;
+}
+
+/* THE STUDIO */
+
+.vision {
+  display: grid;
+  grid-template-columns: 0.35fr 1fr;
+  align-items: start;
+  gap: 40px;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 35px 55px 0;
+  padding-bottom: 0;
+}
+
+.visionImage {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.visionImage img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.visionText {
+  width: 100%;
+}
+
+.visionText h1 {
+  margin: 0 0 22px;
+  font-size: clamp(30px, 2.5vw, 40px);
+  line-height: 1.12;
+}
+
+.visionText p {
+  max-width: 100%;
+  margin: 0 0 12px;
+}
+
+/* CLOSING */
+
+.closing {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 35px 55px 60px;
+  text-align: center;
+}
+
+.closing h1 {
+  margin: 0 0 22px;
+  font-size: clamp(30px, 2.5vw, 40px);
+  line-height: 1.12;
+}
+
+.closing p {
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .intro,
+  .artist,
+  .process,
+  .studio {
+    padding-left: 35px;
+    padding-right: 35px;
+  }
+
+  .vision,
+  .closing {
+    padding-left: 35px;
+    padding-right: 35px;
+  }
+
+  .artist {
+    gap: 30px;
+  }
+
+  .introImage {
+    width: 55%;
+    height: 320px;
+    margin-left: 25px;
+  }
+
+  .artistImage,
+  .studioImage {
+    height: 320px;
+  }
+
+  .process {
+    gap: 30px;
+  }
+
+  .vision {
+    gap: 30px;
+  }
+
+  .processImageLarge {
+    height: 310px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .intro,
+  .artist,
+  .process,
+  .studio {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .vision,
+  .closing {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .intro {
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+
+  .introImage {
+    float: none;
+    width: 100%;
+    margin: 0 0 22px;
+  }
+
+  .introText {
+    max-width: 100%;
+  }
+
+  .intro h1 {
+    max-width: 100%;
+    font-size: clamp(44px, 11vw, 58px);
+  }
+
+  .artist {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+
+  .artistImage {
+    width: 100%;
+  }
+
+  .artistText {
+    max-width: 100%;
+  }
+
+  .artist h2,
+  .process h2 {
+    font-size: 42px;
+  }
+
+  .process {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+
+  .processHeader {
+    display: block;
+    margin: 0;
+  }
+
+  .processHeader h1 {
+    margin-bottom: 18px;
+  }
+
+  .processImages {
+    width: 100%;
+  }
+
+  .processImageSmall {
+    width: 100%;
+    height: auto;
+  }
+
+  .processFooter {
+    margin-top: 18px;
+    text-align: left;
+  }
+
+  .vision {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+
+  .visionImages {
+    width: 100%;
+  }
+
+  .visionImage {
+    width: 100%;
+  }
+
+  .visionText {
+    width: 100%;
+  }
+
+  .vision h2 {
+    font-size: 36px;
+  }
+
+  .closing {
+    padding-top: 35px;
+    padding-bottom: 45px;
+  }
+
+  .closing h2 {
+    font-size: 44px;
+  }
+}
